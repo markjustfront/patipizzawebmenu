@@ -91,6 +91,18 @@
             white-space: nowrap;
         }
 
+        .copyright a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .copyright a:hover,
+        .copyright a:focus-visible {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
         /* Mobile adjustments */
         @media (max-width: 480px) {
             .container {
@@ -119,7 +131,7 @@
             Postres i Còctels
         </div>
         <div class="copyright">
-            © 2026 Pati Pizza • markjustfront
+            © 2026 Pati Pizza • <a class="footer-dev" href="https://markjustfront.github.io/ayllon-works/" target="_blank" rel="noopener">markjustfront · AYLLON WORKS</a>
         </div>
 
         <script>
